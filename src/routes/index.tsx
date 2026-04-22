@@ -12,8 +12,6 @@ import {
 import heroImg from "@/assets/nanu-real/hero-real.jpg";
 import khichuriFeatureImg from "@/assets/nanu-real/achari-khichuri-beef-kosha.jpg";
 import interiorImg from "@/assets/nanu-real/interior-real.jpg";
-import dailyDeal1Img from "@/assets/nanu-real/daily-deal-1.jpg";
-import dailyDeal2Img from "@/assets/nanu-real/daily-deal-2.jpg";
 import chickenAluCurryImg from "@/assets/nanu-real/chicken-alu-curry.jpg";
 import tomatoBhortaImg from "@/assets/nanu-real/tomato-bhorta.jpg";
 import payeshImg from "@/assets/nanu-real/payesh.jpg";
@@ -89,45 +87,6 @@ const reviews = [
     quote: "I called this place my second home. Service is up to the mark and the food is amazing.",
     name: "Mustain Bin Arif",
     meta: "Local Guide · 109 reviews",
-  },
-];
-
-const menuHighlights = [
-  {
-    name: "Achari Khichuri with Beef Kosha & Egg Omelette",
-    price: "Tk 330",
-    desc: "A hearty plate of achari khichuri served with tender beef kosha and omelette.",
-    img: khichuriFeatureImg,
-  },
-  {
-    name: "Daily Deal 1",
-    price: "Tk 260",
-    desc: "An easy, satisfying everyday plate with rice, dal, chicken alu curry, bhorta and omelette.",
-    img: dailyDeal1Img,
-  },
-  {
-    name: "Daily Deal 2",
-    price: "Tk 280",
-    desc: "A fuller plate built around beef kosha, rice, bhorta, dal and omelette.",
-    img: dailyDeal2Img,
-  },
-  {
-    name: "Chicken Alu Curry",
-    price: "Tk 260",
-    desc: "Home-style chicken curry with potato in a gently spiced gravy.",
-    img: chickenAluCurryImg,
-  },
-  {
-    name: "Tomato Bhorta",
-    price: "Tk 50",
-    desc: "Bright, tangy and mashed with onion, chili and mustard oil.",
-    img: tomatoBhortaImg,
-  },
-  {
-    name: "Payesh",
-    price: "Tk 70",
-    desc: "Slow-cooked sweet milk rice with a soft, comforting finish.",
-    img: payeshImg,
   },
 ];
 
@@ -273,55 +232,6 @@ function HomePage() {
               </div>
             </article>
           ))}
-        </div>
-      </section>
-
-      {/* FROM THE MENU */}
-      <section className="bg-secondary/30 border-y border-border">
-        <div className="mx-auto max-w-7xl px-4 md:px-8 py-20 md:py-24">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-            <div>
-              <p className="text-sm font-medium uppercase tracking-[0.2em] text-primary mb-3">
-                From the menu
-              </p>
-              <h2 className="font-display text-4xl md:text-5xl font-semibold text-foreground text-balance">
-                Fresh favourites from the kitchen.
-              </h2>
-            </div>
-            <p className="max-w-xl text-sm leading-relaxed text-muted-foreground">
-              From midday rice plates to comforting khichuri and sweet finishes, these are some of
-              the dishes guests keep coming back for.
-            </p>
-          </div>
-
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {menuHighlights.map((item) => (
-              <article
-                key={item.name}
-                className="overflow-hidden rounded-2xl border border-border bg-card shadow-card-warm"
-              >
-                <div className="aspect-[4/3] overflow-hidden bg-muted">
-                  <img
-                    src={item.img}
-                    alt={item.name}
-                    loading="lazy"
-                    className="h-full w-full object-cover"
-                  />
-                </div>
-                <div className="p-5">
-                  <div className="flex items-start justify-between gap-4">
-                    <h3 className="font-display text-xl text-foreground leading-tight">
-                      {item.name}
-                    </h3>
-                    <span className="whitespace-nowrap font-display text-lg text-primary">
-                      {item.price}
-                    </span>
-                  </div>
-                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{item.desc}</p>
-                </div>
-              </article>
-            ))}
-          </div>
         </div>
       </section>
 

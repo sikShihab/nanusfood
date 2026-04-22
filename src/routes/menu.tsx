@@ -31,6 +31,8 @@ type MenuSection = {
   items: MenuItem[];
 };
 
+const homepageSignatureNames = new Set(["Chicken Alu Curry", "Payesh", "Tomato Bhorta"]);
+
 const foodPhotos = {
   plainRice: "https://images.deliveryhero.io/image/fd-bd/products/3634964.jpg?width=400",
   dailyDeal2: "https://images.deliveryhero.io/image/fd-bd/products/3635000.jpg?width=400",
@@ -273,7 +275,12 @@ const sections: MenuSection[] = [
       },
     ],
   },
-];
+]
+  .map((section) => ({
+    ...section,
+    items: section.items.filter((item) => !homepageSignatureNames.has(item.name)),
+  }))
+  .filter((section) => section.items.length > 0);
 
 function MenuPage() {
   return (

@@ -59,8 +59,8 @@ function AboutPage() {
           </p>
           <p>
             Over the years, the restaurant has grown in reach, but the kitchen has held on to the
-            same values. Kala bhuna is still cooked slowly, bhorta is still made with care, and
-            the menu still leans into the comforting dishes guests return for again and again.
+            same values. Kala bhuna is still cooked slowly, bhorta is still made with care, and the
+            menu still leans into the comforting dishes guests return for again and again.
           </p>
           <blockquote className="border-l-4 border-primary pl-6 italic text-2xl font-display text-foreground">
             "Bengali soul food. Fresh, delicious, and tastes like a home-cooked meal. If you've been

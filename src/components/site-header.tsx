@@ -35,7 +35,7 @@ export function SiteHeader() {
           <img
             src={LOGO_PATH}
             alt="Nanu's Food Factory logo"
-            className="h-10 w-10 rounded-md bg-black object-contain p-1 shadow-card-warm"
+            className="h-11 w-11 rounded-md bg-black object-contain p-0.5 shadow-card-warm"
           />
           <span className="flex flex-col leading-none">
             <span className="font-display text-lg font-semibold tracking-tight text-foreground">

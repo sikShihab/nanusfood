@@ -11,7 +11,7 @@ export function SiteFooter() {
             <img
               src={LOGO_PATH}
               alt="Nanu's Food Factory logo"
-              className="h-12 w-12 rounded-md bg-black object-contain p-1"
+              className="h-14 w-14 rounded-md bg-black object-contain p-0.5"
             />
             <div>
               <p className="font-display text-xl text-cream">Nanu's Food Factory</p>

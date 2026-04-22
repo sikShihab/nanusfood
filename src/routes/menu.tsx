@@ -9,7 +9,7 @@ export const Route = createFileRoute("/menu")({
     meta: buildPageMeta({
       title: "Menu",
       description:
-        "Browse Nanu's Food Factory menu, from bhorta and curry to khichuri, set meals and dessert.",
+        "Browse the Nanu's Food Factory menu for khichuri, bhorta, curry, Bangla food favourites, and Bengali meals in Bashundhara, Dhaka.",
       image: heroImg,
     }),
   }),
@@ -297,6 +297,10 @@ function MenuPage() {
           <p className="mx-auto mt-5 max-w-3xl text-lg text-muted-foreground">
             From rice plates and bhorta to curry, khichuri and dessert, this is the food people come
             back for. Free home delivery is available in Bashundhara R/A on call at 01754-500400.
+          </p>
+          <p className="mx-auto mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+            If you're searching for khichuri in Bashundhara or Bangla food in Bashundhara, this menu
+            is the best place to start.
           </p>
           <a
             href="tel:+8801754500400"

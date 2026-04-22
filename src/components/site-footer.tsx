@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { MapPin, Phone, Clock } from "lucide-react";
+import { FOODPANDA_URL, LOGO_PATH } from "@/lib/metadata";
 
 export function SiteFooter() {
   return (
@@ -7,9 +8,11 @@ export function SiteFooter() {
       <div className="mx-auto max-w-7xl px-4 md:px-8 py-14 grid gap-10 md:grid-cols-4">
         <div className="md:col-span-2">
           <div className="flex items-center gap-2 mb-4">
-            <span className="flex h-10 w-10 items-center justify-center rounded-full bg-spice-gradient text-primary-foreground font-display text-xl font-bold">
-              N
-            </span>
+            <img
+              src={LOGO_PATH}
+              alt="Nanu's Food Factory logo"
+              className="h-12 w-12 rounded-md bg-black object-contain p-1"
+            />
             <div>
               <p className="font-display text-xl text-cream">Nanu's Food Factory</p>
               <p className="font-bangla text-xs text-cream/60">নানু'স ফুড ফ্যাক্টরি</p>
@@ -64,7 +67,7 @@ export function SiteFooter() {
             </li>
             <li>
               <a
-                href="https://www.foodpanda.com.bd/restaurant/p1ab/nanus-food-factory"
+                href={FOODPANDA_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-cream/70 hover:text-saffron"

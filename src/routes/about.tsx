@@ -10,7 +10,7 @@ export const Route = createFileRoute("/about")({
     meta: buildPageMeta({
       title: "Our Story",
       description:
-        "Since 2014, Nanu's Food Factory has been serving warm, home-style Bengali food in Bashundhara, Dhaka.",
+        "Since 2014, Nanu's Food Factory has been serving warm, home-style Bengali and Bangla food in Bashundhara, Dhaka.",
       image: interiorImg,
     }),
   }),

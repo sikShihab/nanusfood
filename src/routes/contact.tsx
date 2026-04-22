@@ -2,14 +2,14 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/site-layout";
 import { Phone, MapPin, Clock, UtensilsCrossed, Truck, Accessibility } from "lucide-react";
 import heroImg from "@/assets/nanu-real/interior-real.jpg";
-import { buildPageMeta } from "@/lib/metadata";
+import { buildPageMeta, FOODPANDA_URL } from "@/lib/metadata";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: buildPageMeta({
       title: "Visit Us",
       description:
-        "Visit Nanu's Food Factory in Bashundhara, Dhaka, or call 01754-500400 for orders, delivery and reservations.",
+        "Visit Nanu's Food Factory in Bashundhara, Dhaka, or call 01754-500400 for Bangla food, khichuri, delivery, and reservations.",
       image: heroImg,
     }),
   }),
@@ -85,7 +85,7 @@ function ContactPage() {
                   </a>
                   . You can also order on{" "}
                   <a
-                    href="https://www.foodpanda.com.bd/restaurant/p1ab/nanus-food-factory"
+                    href={FOODPANDA_URL}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-primary hover:underline"

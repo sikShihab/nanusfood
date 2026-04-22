@@ -17,14 +17,14 @@ import tomatoBhortaImg from "@/assets/nanu-real/tomato-bhorta.jpg";
 import payeshImg from "@/assets/nanu-real/payesh.jpg";
 import polaoRoastImg from "@/assets/nanu-real/polao-roast.jpg";
 import { SiteLayout } from "@/components/site-layout";
-import { buildPageMeta } from "@/lib/metadata";
+import { BRAND_TITLE, buildPageMeta, FOODPANDA_URL } from "@/lib/metadata";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: buildPageMeta({
-      title: "Authentic Bengali Home Cooking in Dhaka",
+      title: BRAND_TITLE,
       description:
-        "Known for beef kala bhuna, achari khichuri and comforting Bengali favourites in Bashundhara, Dhaka. Dine in, take away or order delivery.",
+        "Official website of Nanu's Food Factory in Bashundhara, Dhaka. Find khichuri, bhorta, kala bhuna, Bangla food favourites, and delivery details.",
       image: heroImg,
     }),
   }),
@@ -110,9 +110,13 @@ function HomePage() {
               Since 2014, Nanu's Food Factory has been serving the kind of Bengali cooking people
               crave when they want familiar spice, generous plates and a meal that feels like home.
             </p>
+            <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted-foreground">
+              Looking for khichuri in Bashundhara, Bangla food in Bashundhara, or the official
+              Nanu's Food Factory website? You're in the right place.
+            </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a
-                href="https://www.foodpanda.com.bd/restaurant/p1ab/nanus-food-factory"
+                href={FOODPANDA_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center rounded-full bg-primary px-7 py-3.5 text-base font-semibold text-primary-foreground shadow-warm transition-all hover:scale-[1.02]"
@@ -331,7 +335,7 @@ function HomePage() {
               the sort of plate that turns a simple meal into a proper comfort-food craving.
             </p>
             <a
-              href="https://www.foodpanda.com.bd/restaurant/p1ab/nanus-food-factory"
+              href={FOODPANDA_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-8 inline-flex items-center justify-center rounded-full bg-saffron px-7 py-3.5 text-base font-semibold text-charcoal hover:bg-saffron/90"

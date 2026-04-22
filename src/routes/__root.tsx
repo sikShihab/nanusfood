@@ -2,7 +2,13 @@ import { Outlet, Link, createRootRoute, HeadContent, Scripts } from "@tanstack/r
 
 import appCss from "../styles.css?url";
 import heroImg from "@/assets/nanu-real/hero-real.jpg";
-import { buildPageMeta, DEFAULT_DESCRIPTION, SITE_NAME } from "@/lib/metadata";
+import {
+  BRAND_TITLE,
+  buildPageMeta,
+  DEFAULT_DESCRIPTION,
+  LOGO_PATH,
+  RESTAURANT_STRUCTURED_DATA,
+} from "@/lib/metadata";
 
 function NotFoundComponent() {
   return (
@@ -32,7 +38,7 @@ export const Route = createRootRoute({
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       ...buildPageMeta({
-        title: SITE_NAME,
+        title: BRAND_TITLE,
         description: DEFAULT_DESCRIPTION,
         image: heroImg,
       }),
@@ -44,6 +50,14 @@ export const Route = createRootRoute({
       {
         rel: "stylesheet",
         href: appCss,
+      },
+      {
+        rel: "icon",
+        href: LOGO_PATH,
+      },
+      {
+        rel: "apple-touch-icon",
+        href: LOGO_PATH,
       },
     ],
   }),
@@ -57,6 +71,10 @@ function RootShell({ children }: { children: React.ReactNode }) {
     <html lang="en-BD">
       <head>
         <HeadContent />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: RESTAURANT_STRUCTURED_DATA }}
+        />
       </head>
       <body>
         {children}

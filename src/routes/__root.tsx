@@ -1,6 +1,7 @@
 import { Outlet, Link, createRootRoute, HeadContent, Scripts } from "@tanstack/react-router";
 
 import appCss from "../styles.css?url";
+import heroImg from "@/assets/nanu-real/hero-real.jpg";
 
 function NotFoundComponent() {
   return (
@@ -52,8 +53,8 @@ export const Route = createRootRoute({
         content:
           "Comforting Bengali home cooking in Bashundhara, Dhaka. Discover khichuri, kala bhuna, bhorta, thali and sweet finishes at Nanu's Food Factory.",
       },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/8aefc528-7241-4aee-ad50-962b499b95e6/id-preview-1ada3e9a--62948aa6-79ca-4d2a-a300-0908dc71f0e9.lovable.app-1776603218539.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/8aefc528-7241-4aee-ad50-962b499b95e6/id-preview-1ada3e9a--62948aa6-79ca-4d2a-a300-0908dc71f0e9.lovable.app-1776603218539.png" },
+      { property: "og:image", content: heroImg },
+      { name: "twitter:image", content: heroImg },
     ],
     links: [
       {

@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Phone } from "lucide-react";
-import heroImg from "@/assets/hero-thali.jpg";
+import heroImg from "@/assets/nanu-real/meal-tray.jpg";
 import { SiteLayout } from "@/components/site-layout";
 
 export const Route = createFileRoute("/menu")({
@@ -53,8 +53,7 @@ const foodPhotos = {
   eggBhorta: "https://images.deliveryhero.io/image/fd-bd/products/3634969.jpg?width=400",
   badamBhorta: "https://images.deliveryhero.io/image/fd-bd/Products/3634971.jpg?width=400",
   kochuBhorta: "https://images.deliveryhero.io/image/fd-bd/Products/3634976.jpg?width=400",
-  kachaKolaBhorta:
-    "https://images.deliveryhero.io/image/fd-bd/Products/3634977.jpg?width=400",
+  kachaKolaBhorta: "https://images.deliveryhero.io/image/fd-bd/Products/3634977.jpg?width=400",
   bhendiBhorta: "https://images.deliveryhero.io/image/fd-bd/products/3634982.jpg?width=400",
   achariBegun: "https://images.deliveryhero.io/image/fd-bd/products/3634961.jpg?width=400",
   mixedVegetable: "https://images.deliveryhero.io/image/fd-bd/Products/4493342.jpg?width=400",
@@ -297,9 +296,8 @@ function MenuPage() {
             <br className="hidden sm:block" /> from bhorta to khichuri.
           </h1>
           <p className="mx-auto mt-5 max-w-3xl text-lg text-muted-foreground">
-            From rice plates and bhorta to curry, khichuri and dessert, this is the food people
-            come back for. Free home delivery is available in Bashundhara R/A on call at
-            01754-500400.
+            From rice plates and bhorta to curry, khichuri and dessert, this is the food people come
+            back for. Free home delivery is available in Bashundhara R/A on call at 01754-500400.
           </p>
           <a
             href="tel:+8801754500400"
@@ -354,7 +352,11 @@ function MenuPage() {
                         />
                       </div>
                     )}
-                    <div className={item.img ? "flex flex-1 items-start justify-between gap-4 p-5" : ""}>
+                    <div
+                      className={
+                        item.img ? "flex flex-1 items-start justify-between gap-4 p-5" : ""
+                      }
+                    >
                       <div className="min-w-0">
                         {item.tag && (
                           <span className="mb-3 inline-flex rounded-full bg-saffron/15 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-widest text-primary">

@@ -1,11 +1,15 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Star, Clock, MapPin, Truck, UtensilsCrossed, ShieldCheck, Quote, Phone } from "lucide-react";
+import {
+  Star,
+  Clock,
+  MapPin,
+  Truck,
+  UtensilsCrossed,
+  ShieldCheck,
+  Quote,
+  Phone,
+} from "lucide-react";
 import heroImg from "@/assets/nanu-real/hero-real.jpg";
-import khichuriImg from "@/assets/dish-khichuri.jpg";
-import kalabhunaImg from "@/assets/dish-kalabhuna.jpg";
-import kulfiImg from "@/assets/dish-kulfi.jpg";
-import bhortaImg from "@/assets/dish-bhorta.jpg";
-import polaoImg from "@/assets/dish-polao.jpg";
 import khichuriFeatureImg from "@/assets/nanu-real/achari-khichuri-beef-kosha.jpg";
 import interiorImg from "@/assets/nanu-real/interior-real.jpg";
 import dailyDeal1Img from "@/assets/nanu-real/daily-deal-1.jpg";
@@ -13,6 +17,7 @@ import dailyDeal2Img from "@/assets/nanu-real/daily-deal-2.jpg";
 import chickenAluCurryImg from "@/assets/nanu-real/chicken-alu-curry.jpg";
 import tomatoBhortaImg from "@/assets/nanu-real/tomato-bhorta.jpg";
 import payeshImg from "@/assets/nanu-real/payesh.jpg";
+import polaoRoastImg from "@/assets/nanu-real/polao-roast.jpg";
 import { SiteLayout } from "@/components/site-layout";
 
 export const Route = createFileRoute("/")({
@@ -39,22 +44,54 @@ export const Route = createFileRoute("/")({
 });
 
 const signature = [
-  { name: "Beef Thali", desc: "A generous spread of rice, dal, kala bhuna, bhorta and all the little comforts around it.", img: heroImg, tag: "Most popular" },
-  { name: "Beef Kala Bhuna", desc: "Slow-cooked the old-fashioned way until the spice turns deep, dark and rich.", img: kalabhunaImg, tag: "Signature" },
-  { name: "Achari Khichuri", desc: "Warm, fragrant khichuri with a pickle-spiced edge and a proper comforting finish.", img: khichuriImg, tag: "Rainy-day favourite" },
-  { name: "Malai Pista Kulfi", desc: "A creamy, slow-set kulfi with pistachio and cardamom for the sweet ending you wait for.", img: kulfiImg, tag: "Dessert" },
-  { name: "Bhorta Platter", desc: "A table-filling mix of soft, smoky, spicy bhortas made for sharing and second helpings.", img: bhortaImg, tag: "Homely" },
-  { name: "Biye Barir Polao", desc: "Soft, aromatic polao with the festive touch that makes it feel like a family occasion.", img: polaoImg, tag: "Festive" },
+  {
+    name: "Beef Thali",
+    desc: "A generous spread of rice, dal, kala bhuna, bhorta and all the little comforts around it.",
+    img: heroImg,
+    tag: "Most popular",
+  },
+  {
+    name: "Achari Khichuri",
+    desc: "Warm, fragrant khichuri with a pickle-spiced edge and a proper comforting finish.",
+    img: khichuriFeatureImg,
+    tag: "Rainy-day favourite",
+  },
+  {
+    name: "Polao with Roast",
+    desc: "Soft, aromatic polao with a celebratory touch that makes it feel like a family occasion.",
+    img: polaoRoastImg,
+    tag: "Festive",
+  },
+  {
+    name: "Chicken Alu Curry",
+    desc: "Home-style chicken curry with potato in a gently spiced gravy.",
+    img: chickenAluCurryImg,
+    tag: "Homely",
+  },
+  {
+    name: "Tomato Bhorta",
+    desc: "Bright, tangy and mashed with onion, chili and mustard oil.",
+    img: tomatoBhortaImg,
+    tag: "Everyday favourite",
+  },
+  {
+    name: "Payesh",
+    desc: "Slow-cooked sweet milk rice with a soft, comforting finish.",
+    img: payeshImg,
+    tag: "Dessert",
+  },
 ];
 
 const reviews = [
   {
-    quote: "Bengali soul food. Fresh, delicious and tastes like home cooked meal. Their bhortas are too good.",
+    quote:
+      "Bengali soul food. Fresh, delicious and tastes like home cooked meal. Their bhortas are too good.",
     name: "Farhan Malique",
     meta: "Google Review",
   },
   {
-    quote: "Delighting customers for over 10 years. The taste still feels like an old aunty's kitchen — truly homely.",
+    quote:
+      "Delighting customers for over 10 years. The taste still feels like an old aunty's kitchen — truly homely.",
     name: "Dewan Asif",
     meta: "Local Guide · 614 reviews",
   },
@@ -117,7 +154,8 @@ function HomePage() {
             </div>
             <h1 className="font-display text-5xl md:text-6xl lg:text-7xl font-semibold leading-[1.05] tracking-tight text-foreground text-balance">
               The taste of <span className="text-primary italic">home,</span>
-              <br />served the Bengali way.
+              <br />
+              served the Bengali way.
             </h1>
             <p className="mt-6 text-lg text-muted-foreground max-w-xl leading-relaxed">
               Since 2014, Nanu's Food Factory has been serving the kind of Bengali cooking people
@@ -146,11 +184,15 @@ function HomePage() {
                 <dd className="font-display text-2xl text-foreground mt-1">2014</dd>
               </div>
               <div>
-                <dt className="text-xs uppercase tracking-wider text-muted-foreground">Per person</dt>
+                <dt className="text-xs uppercase tracking-wider text-muted-foreground">
+                  Per person
+                </dt>
                 <dd className="font-display text-2xl text-foreground mt-1">৳200–400</dd>
               </div>
               <div>
-                <dt className="text-xs uppercase tracking-wider text-muted-foreground">Open till</dt>
+                <dt className="text-xs uppercase tracking-wider text-muted-foreground">
+                  Open till
+                </dt>
                 <dd className="font-display text-2xl text-foreground mt-1">11 PM</dd>
               </div>
             </dl>
@@ -285,9 +327,7 @@ function HomePage() {
                       {item.price}
                     </span>
                   </div>
-                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                    {item.desc}
-                  </p>
+                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{item.desc}</p>
                 </div>
               </article>
             ))}
@@ -315,8 +355,8 @@ function HomePage() {
             </h2>
             <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
               What began as a cosy sit-down spot near Bashundhara has grown into one of the city's
-              best-loved Bengali kitchens. The cooking still leans on patience, balance and the
-              kind of warmth that makes regulars feel at home.
+              best-loved Bengali kitchens. The cooking still leans on patience, balance and the kind
+              of warmth that makes regulars feel at home.
             </p>
             <p className="mt-4 text-muted-foreground leading-relaxed">
               Whether you drop in for a full thali, stop by on a rainy afternoon for khichuri, or

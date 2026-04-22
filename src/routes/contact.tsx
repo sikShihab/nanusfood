@@ -1,22 +1,17 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/site-layout";
 import { Phone, MapPin, Clock, UtensilsCrossed, Truck, Accessibility } from "lucide-react";
+import heroImg from "@/assets/nanu-real/interior-real.jpg";
+import { buildPageMeta } from "@/lib/metadata";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
-    meta: [
-      { title: "Visit Us — Nanu's Food Factory | Bashundhara, Dhaka" },
-      {
-        name: "description",
-        content:
-          "Visit Nanu's Food Factory in Bashundhara, Dhaka, or call 01754-500400 for orders, delivery and reservations.",
-      },
-      { property: "og:title", content: "Visit Nanu's Food Factory" },
-      {
-        property: "og:description",
-        content: "Reservations, directions and contact information for Nanu's Food Factory, Dhaka.",
-      },
-    ],
+    meta: buildPageMeta({
+      title: "Visit Us",
+      description:
+        "Visit Nanu's Food Factory in Bashundhara, Dhaka, or call 01754-500400 for orders, delivery and reservations.",
+      image: heroImg,
+    }),
   }),
   component: ContactPage,
 });

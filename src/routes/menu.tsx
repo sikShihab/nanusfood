@@ -2,24 +2,16 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Phone } from "lucide-react";
 import heroImg from "@/assets/nanu-real/meal-tray.jpg";
 import { SiteLayout } from "@/components/site-layout";
+import { buildPageMeta } from "@/lib/metadata";
 
 export const Route = createFileRoute("/menu")({
   head: () => ({
-    meta: [
-      { title: "Menu — Nanu's Food Factory | Bengali Meals, Vorta, Rice & Dessert" },
-      {
-        name: "description",
-        content:
-          "Browse Nanu's Food Factory menu, from bhorta and curry to khichuri, set meals and dessert.",
-      },
-      { property: "og:title", content: "Menu — Nanu's Food Factory" },
-      {
-        property: "og:description",
-        content:
-          "A menu full of comforting Bengali favourites, from everyday rice plates to bhorta, khichuri and dessert.",
-      },
-      { property: "og:image", content: heroImg },
-    ],
+    meta: buildPageMeta({
+      title: "Menu",
+      description:
+        "Browse Nanu's Food Factory menu, from bhorta and curry to khichuri, set meals and dessert.",
+      image: heroImg,
+    }),
   }),
   component: MenuPage,
 });

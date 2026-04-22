@@ -34,9 +34,7 @@ export function SiteFooter() {
                 <a href="tel:+8801754500400" className="hover:text-cream">
                   01754-500400
                 </a>
-                <p className="mt-1 text-xs text-cream/50">
-                  Free home delivery in Bashundhara R/A
-                </p>
+                <p className="mt-1 text-xs text-cream/50">Free home delivery in Bashundhara R/A</p>
               </div>
             </li>
             <li className="flex gap-3">

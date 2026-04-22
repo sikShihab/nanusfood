@@ -3,23 +3,16 @@ import { SiteLayout } from "@/components/site-layout";
 import interiorImg from "@/assets/nanu-real/interior-real.jpg";
 import polaoRoastImg from "@/assets/nanu-real/polao-roast.jpg";
 import khichuriKoshaImg from "@/assets/nanu-real/khichuri-kosha.jpg";
+import { buildPageMeta } from "@/lib/metadata";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
-    meta: [
-      { title: "Our Story — Nanu's Food Factory | A Decade of Bengali Cooking in Dhaka" },
-      {
-        name: "description",
-        content:
-          "Since 2014, Nanu's Food Factory has been serving warm, home-style Bengali food in Bashundhara, Dhaka.",
-      },
-      { property: "og:title", content: "Our Story — Nanu's Food Factory" },
-      {
-        property: "og:description",
-        content: "A decade of feeding Dhaka homely Bengali food, the way Nanu would.",
-      },
-      { property: "og:image", content: interiorImg },
-    ],
+    meta: buildPageMeta({
+      title: "Our Story",
+      description:
+        "Since 2014, Nanu's Food Factory has been serving warm, home-style Bengali food in Bashundhara, Dhaka.",
+      image: interiorImg,
+    }),
   }),
   component: AboutPage,
 });
@@ -70,8 +63,8 @@ function AboutPage() {
             the menu still leans into the comforting dishes guests return for again and again.
           </p>
           <blockquote className="border-l-4 border-primary pl-6 italic text-2xl font-display text-foreground">
-            "Bengali soul food. Fresh, delicious, and tastes like a home-cooked meal. If you've
-            been feeling a little homesick — come here."
+            "Bengali soul food. Fresh, delicious, and tastes like a home-cooked meal. If you've been
+            feeling a little homesick — come here."
             <footer className="mt-3 text-sm font-body not-italic text-muted-foreground">
               — Farhan Malique, Google review
             </footer>
@@ -103,11 +96,12 @@ function AboutPage() {
             { v: "950+", l: "Google reviews" },
             { v: "4.1★", l: "Average rating" },
           ].map((s) => (
-            <div key={s.l} className="rounded-2xl border border-border bg-card p-8 shadow-card-warm">
+            <div
+              key={s.l}
+              className="rounded-2xl border border-border bg-card p-8 shadow-card-warm"
+            >
               <p className="font-display text-5xl text-primary">{s.v}</p>
-              <p className="mt-2 text-sm uppercase tracking-widest text-muted-foreground">
-                {s.l}
-              </p>
+              <p className="mt-2 text-sm uppercase tracking-widest text-muted-foreground">{s.l}</p>
             </div>
           ))}
         </div>

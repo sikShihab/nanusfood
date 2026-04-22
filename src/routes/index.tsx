@@ -19,26 +19,16 @@ import tomatoBhortaImg from "@/assets/nanu-real/tomato-bhorta.jpg";
 import payeshImg from "@/assets/nanu-real/payesh.jpg";
 import polaoRoastImg from "@/assets/nanu-real/polao-roast.jpg";
 import { SiteLayout } from "@/components/site-layout";
+import { buildPageMeta } from "@/lib/metadata";
 
 export const Route = createFileRoute("/")({
   head: () => ({
-    meta: [
-      { title: "Nanu's Food Factory — Authentic Bengali Home Cooking in Dhaka" },
-      {
-        name: "description",
-        content:
-          "Known for beef kala bhuna, achari khichuri and comforting Bengali favourites in Bashundhara, Dhaka. Dine in, take away or order delivery.",
-      },
-      { property: "og:title", content: "Nanu's Food Factory — Authentic Bengali Home Cooking" },
-      {
-        property: "og:description",
-        content:
-          "A warm Bengali kitchen in Bashundhara, Dhaka, serving familiar flavours, hearty plates and everyday comfort.",
-      },
-      { property: "og:image", content: heroImg },
-      { name: "twitter:image", content: heroImg },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
+    meta: buildPageMeta({
+      title: "Authentic Bengali Home Cooking in Dhaka",
+      description:
+        "Known for beef kala bhuna, achari khichuri and comforting Bengali favourites in Bashundhara, Dhaka. Dine in, take away or order delivery.",
+      image: heroImg,
+    }),
   }),
   component: HomePage,
 });

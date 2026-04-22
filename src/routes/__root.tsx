@@ -2,6 +2,7 @@ import { Outlet, Link, createRootRoute, HeadContent, Scripts } from "@tanstack/r
 
 import appCss from "../styles.css?url";
 import heroImg from "@/assets/nanu-real/hero-real.jpg";
+import { buildPageMeta, DEFAULT_DESCRIPTION, SITE_NAME } from "@/lib/metadata";
 
 function NotFoundComponent() {
   return (
@@ -30,31 +31,14 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Nanu's Food Factory" },
-      {
-        name: "description",
-        content:
-          "Comforting Bengali home cooking in Bashundhara, Dhaka. Discover khichuri, kala bhuna, bhorta, thali and sweet finishes at Nanu's Food Factory.",
-      },
+      ...buildPageMeta({
+        title: SITE_NAME,
+        description: DEFAULT_DESCRIPTION,
+        image: heroImg,
+      }),
       { name: "author", content: "Nanu's Food Factory" },
       { name: "theme-color", content: "#8a3412" },
-      { property: "og:title", content: "Nanu's Food Factory" },
-      {
-        property: "og:description",
-        content:
-          "Comforting Bengali home cooking in Bashundhara, Dhaka. Discover khichuri, kala bhuna, bhorta, thali and sweet finishes at Nanu's Food Factory.",
-      },
-      { property: "og:type", content: "website" },
       { property: "og:locale", content: "en_BD" },
-      { name: "twitter:card", content: "summary" },
-      { name: "twitter:title", content: "Nanu's Food Factory" },
-      {
-        name: "twitter:description",
-        content:
-          "Comforting Bengali home cooking in Bashundhara, Dhaka. Discover khichuri, kala bhuna, bhorta, thali and sweet finishes at Nanu's Food Factory.",
-      },
-      { property: "og:image", content: heroImg },
-      { name: "twitter:image", content: heroImg },
     ],
     links: [
       {
